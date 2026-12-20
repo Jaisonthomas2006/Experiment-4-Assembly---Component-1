@@ -34,7 +34,3 @@ The given component was completed.
 IMAGE: <img width="1600" height="900" alt="WhatsApp Image 2026-12-20 at 4 31 57 PM" src="https://github.com/user-attachments/assets/4b44ca72-7377-402f-ad67-31037db2b09d" />
 
 FILE : https://drive.google.com/drive/folders/1kgED7WLSGNvj8TeWcgsNF5DANawR_Z10
-
-
-
-FILE:https://drive.google.com/file/d/1vSfoa877Rt4pqHrAxRqkaWVRpDwC8AfX/view?usp=drivesdk
